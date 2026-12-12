@@ -64,3 +64,13 @@ unless listed here. Each says how to reverse it.
    applause, clapping) per the script comments and speech recognition: no subtitle. Short battle movies
    (MV08/09/11/12/15/17/18/19): two recognition runs gave only typical noise hallucinations that disagree, so
    they are taken as having no speech (not listened to). Library voice samples: see progress.md (user decision).
+17. **Archive packed in place for a small patch (2026-12-12)**: tools/ipkpack.pack_inplace keeps every unchanged
+   file at its original offset with its original bytes; changed files go back into their own slot when they fit,
+   the rest (86) into free space left in other slots (no file needed recompressing). Patch 402 MB instead of
+   1.5 GB (the old packer recompressed the whole 1.1 GB archive). Every file was read back and compared; tested
+   in RPCS3 (story, pictures, movies, config). Reverse: build.py back to ipkpack.pack(..., pad_to=...).
+18. **Text speed labels "Slow / Mid / Fast / Max"** (were Slow / Normal / Fast / Instant): the selection
+   brackets are a fixed picture with 83 px inside; "Normal" and "Instant" were cut off. Reverse: VALUES in
+   tools/pics/config.py.
+19. **Release = xdelta against the decrypted image** (user, 2026-12-12, option a). tools/release.py, tools/vcdiff.py
+   (from the Harlock PS2 project, made streaming/numpy-fast). Patch + README.txt in work/release/.

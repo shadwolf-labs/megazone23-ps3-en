@@ -156,3 +156,25 @@
 **Next**
 - Emulator checks auto-play hasn't reached: a battle, library, configuration, save/load, boot notice.
 - Listen to one subtitled movie for sound sync.
+
+## 2026-12-12 (later) - v1.0 release preparation
+**Finished**
+- User: movies reviewed ("great"), Library voice samples stay without text, patch format (a) = xdelta against
+  the decrypted image; they will test on a real PS3 later.
+- Archive now packed in place (unchanged files keep their place): patch 402 MB instead of 1.5 GB.
+- Text speed labels shortened to Slow / Mid / Fast / Max ("Normal"/"Instant" were cut by the brackets).
+- test_v1.0/MZ23_v1.0.iso = release disc (checked in RPCS3: boot, title, story, config screens; captures/v10,
+  v10m, v10c, rd1, rd2). Patch + README.txt in work/release/, verified by applying it to the original.
+- README.md with 4 screenshots, .gitignore, first local git commit (not pushed).
+- Test discs t13, t14, t15, rev_movies deleted (replaced by v1.0).
+
+**Learned**
+- RPCS3's "Screenshot saved" pop-up shows in the next shot if taken within ~5 s: space README shots 7+ s apart.
+- The Library menu item is locked on a fresh save, so it can't be checked without a cleared save.
+
+**For the user**
+- Go-ahead to push to GitHub and publish the v1.0 release (patch is 402 MB; GitHub allows up to 2 GB per file).
+- The game's name in the PS3 system menu (PARAM.SFO) is still Japanese: keep, or change to English?
+
+**Next**
+- Battle, save/load and Library screens not yet seen in the emulator (pictures translated, unverified).

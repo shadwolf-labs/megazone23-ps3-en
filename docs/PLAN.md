@@ -4,13 +4,13 @@
 |---|---|---|
 | 0 | A good disc image (Redump match) | done 2026-12-11: decrypted copy, identical to Redump 100774 once encrypted |
 | 1 | Tools set up: RPCS3 private copy + firmware, EBOOT decrypted + Ghidra, Redump check | done 2026-12-11 (automation, archive, movies still to do) |
-| 2 | First English on screen (proof) | to do |
-| 3 | Test-build builder: archive rebuilt, files grown/moved, image rebuilt | to do |
-| 4 | Text and picture words: title screen + "Translation by shadwolf-labs", menus, adventure text, pictures | to do |
-| 5 | Speech: movies MV01-MV20, in-game voice: speech recognition, then subtitles | to do |
-| 6 | Check every screen in RPCS3 | to do |
-| 7 | User reviews (two scenes per viewing), fixes | to do |
-| 8 | Patch v1.0, GitHub release (ask first) | to do |
+| 2 | First English on screen (proof) | done |
+| 3 | Test-build builder: archive rebuilt, files grown/moved, image rebuilt | done |
+| 4 | Text and picture words: title screen + "Translation by shadwolf-labs", menus, adventure text, pictures | done |
+| 5 | Speech: movies MV01-MV20, in-game voice: speech recognition, then subtitles | done |
+| 6 | Check every screen in RPCS3 | mostly: story, movies, title, config; not yet battle, save/load, Library |
+| 7 | User reviews (two scenes per viewing), fixes | movies reviewed 2026-12-12; user tests on real PS3 |
+| 8 | Patch v1.0, GitHub release (ask first) | patch + README ready, local git commit; push/release waits for the user |
 
 ## Decisions made by the user
 1. Repo: https://github.com/shadwolf-labs/megazone23-ps3-en (2026-12-11). Push only when they say so.
