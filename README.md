@@ -4,7 +4,7 @@ An English fan translation of *Megazone 23: Aoi Garland* (メガゾーン２３ 
 the Sony PlayStation 3, by **shadwolf-labs**. A story game set in the world of the *Megazone 23* anime: an
 illustrated adventure with voiced scenes, anime movies and Garland battles.
 
-**Current version: 1.0.** Download it from [Releases](../../releases/latest).
+**Current version: 1.0.1** (the game's name in the PS3 menu is now English). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
 
@@ -15,7 +15,7 @@ illustrated adventure with voiced scenes, anime movies and Garland battles.
 
 ## Translated
 
-- The title screen and "Translation by shadwolf-labs"
+- The title screen and "Translation by shadwolf-labs"; the game's name in the PS3 menu
 - The whole story: every line of dialogue and narration, name plates, place names, choices
 - Menus and screens: configuration, save/load, the Library, the battle and cockpit displays, help lines
 - Chapter cards, and story text painted into pictures (a banner, a street screen, an ID card)
@@ -41,13 +41,13 @@ The patch applies to the **decrypted** image of the Redump disc ([redump.org dis
    |---|---|---|
    | 4BD2C518 | 11466589bb8285244fd6d6e81a032d0b | 891071ba9f1e3995e27b8cc126a3274d6bbfba70 |
 
-2. Apply `Megazone.23.Aoi.Garland.English.v1.0.xdelta` to the decrypted image with
+2. Apply `Megazone.23.Aoi.Garland.English.v1.0.1.xdelta` to the decrypted image with
    [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or another xdelta patcher. The patch refuses
    a file that is not the right image. Patched (same size):
 
    | CRC32 | MD5 | SHA-1 |
    |---|---|---|
-   | 51A4A87C | 7a93b453bdd7939440d089a1a789d4e3 | 8c28dc1ae57e20285cb0a24fdfaf88b02b8f74e0 |
+   | F3145ED5 | 5eeaa8d9059aba88710e7a664d336e39 | 70332ba5daa4de8f32636b8fe93cf92952c0b851 |
 
 Play the patched image the usual way on a PlayStation 3 with custom firmware or HEN, or in RPCS3. Only the
 game's data files and movies change; the game program is untouched and the disc layout stays the original's.
@@ -57,7 +57,6 @@ game's data files and movies change; the game program is untouched and the disc 
 - Shop signs and adverts in the street scenes, logos, and the title logo stay as drawn.
 - The Library's character voice samples play without on-screen text (the same lines are subtitled in the story).
 - The ending movie's staff credits stay Japanese (translating them would make the patch about 280 MB larger).
-- The game's name in the PS3 system menu stays Japanese.
 
 Reports are welcome in [Issues](../../issues).
 
@@ -67,7 +66,7 @@ The tools in [`tools/`](tools/) rebuild the translation from your own copy of th
 numpy; ffmpeg for the movies). No game data is included in this repository. Put the decrypted `.iso` in the
 project folder and extract it into `work/` as described in [`NOTES.md`](NOTES.md);
 `python -X utf8 tools/build.py NAME` builds `test_NAME/MZ23_NAME.iso`, and
-`python -X utf8 tools/release.py v1.0 --disc test_NAME/MZ23_NAME.iso` makes the patch in `work/release/`.
+`python -X utf8 tools/release.py v1.0.1 --disc test_NAME/MZ23_NAME.iso` makes the patch in `work/release/`.
 
 ## Credits
 

@@ -78,3 +78,5 @@ unless listed here. Each says how to reverse it.
    3-minute movie (277 MB of the 402 MB patch). Patch now 125 MB. Live subtitles over movies are impossible
    without new program code (test ovl). The English credit list stays in script/en/credits_mv06.json.
    Reverse: build with MV06_CREDITS=1 (tools/gen_movies.py).
+21. **PS3 menu name in English** (user, 2026-12-12): PARAM.SFO TITLE = "Megazone 23: Aoi Garland" (tools/ps3/sfo.py,
+   set in tools/build.py). v1.0.1. Reverse: remove the PARAM.SFO lines in build.py.

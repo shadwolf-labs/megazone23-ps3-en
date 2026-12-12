@@ -35,6 +35,10 @@ def build(name, use_gen=True):
     iso = os.path.join(out, f"MZ23_{name}.iso")
     shutil.copyfile(ORIGINAL, iso)
     disc = {"PS3_GAME/USRDIR/DATA_P/DATA.IPH": iph, "PS3_GAME/USRDIR/DATA_P/DATA.IPK": ipkf}
+    # game name in the PS3 menu (user, 2026-12-12)
+    import sfo
+    disc["PS3_GAME/PARAM.SFO"] = sfo.set_text(open(os.path.join(ROOT, "work", "disc", "PS3_GAME", "PARAM.SFO"), "rb").read(),
+                                              "TITLE", "Megazone 23: Aoi Garland")
     if use_gen:
         import gen_movies
         disc.update(gen_movies.build_disc())          # movies with burned-in subtitles (whole disc files)
