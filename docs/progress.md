@@ -187,3 +187,7 @@
   optional crf= (not used).
 - Waiting on the user: (a) re-encode only the subtitled seconds (rest of each movie byte-identical), credits
   movie still ~277 MB; (b) same, credits left Japanese (~20-30 MB patch); (c) try the program change.
+- User (2026-12-12): keep the 125 MB patch (full re-encode of MV04/10/13/14/16, credits original); no partial
+  re-encode. work/release/ holds the 125 MB v1.0 patch + README.txt; test_v1.0 = matching disc.
+- Still for the user: go-ahead to push to GitHub and publish v1.0 (or after their real-PS3 test); PS3 menu
+  name (PARAM.SFO) Japanese or English.
