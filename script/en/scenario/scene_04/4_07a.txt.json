@@ -1,0 +1,18 @@
+{
+ "0000": "Hiroto!",
+ "0001": "The Garland's here!",
+ "0002": "Enemy approaching! Open fire!",
+ "0003": "Wh-what's that?!",
+ "0004": "Another Garland's coming! A red... a red Garland!",
+ "0005": "Huh? A red Garland?",
+ "0006": "The red Garland from the movie... It's here!",
+ "0007": "So... it's still fighting after all.",
+ "0008": "...The red... Garland...",
+ "_notes": {
+  "0003": "Plate says Soldier A but the voice is Mira's (mi0285).",
+  "0005": "Plate says Mami; voice is Mira (mi0286).",
+  "0006": "Plate says Mami; voice is Masamune (on0119).",
+  "0007": "Plate says Mami; voice is Masamune (on0120).",
+  "0008": "Plate says Mami; voice is Hiroto (hi0757)."
+ }
+}

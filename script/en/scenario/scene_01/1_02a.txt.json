@@ -1,0 +1,12 @@
+{
+ "0000": "Come to think of it, I never asked your name.",
+ "0001": "...I'm Mira. Mira Arai.",
+ "0002": "[l][r]",
+ "0003": "Okay, Mira. Hold on tight. So, where to? I'll take you anywhere!",
+ "0004": "Ikebukuro! Take me to Ikebukuro! My apartment's there!",
+ "0005": "Ikebukuro it is! Okay!",
+ "_notes": {
+  "0001": "NEW TERM: 荒井みら = Mira Arai (surname reading Arai assumed).",
+  "0002": "The Japanese splits the line as '...荒井みら' + '。[l][r]' (the period on its own script line). The full sentence is in 0001; 0002 keeps only the [l][r] tags so the page still waits/ends there."
+ }
+}

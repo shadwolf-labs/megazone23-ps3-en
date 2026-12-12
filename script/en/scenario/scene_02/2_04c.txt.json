@@ -1,0 +1,28 @@
+{
+ "0000": "What is this?",
+ "0001": "A bike. Why?",
+ "0002": "It looks like nothing but a tank to me...",
+ "0003": "Hop on and show me the way!",
+ "0004": "What, ride double? You're joking. I don't want to get on this thing!",
+ "0005": "......Then just tell me where it is.",
+ "0006": "It seems to have a navigation function, so I'll hook it up to my laptop and send over the map data.",
+ "0007": "Thanks.",
+ "0008": "The theater's called the Sun Theater.",
+ "0009": "Got it.",
+ "0010": "It's called the Sun Theater, but it only shows movies with unhappy endings!",
+ "0011": "...Got it.",
+ "0012": "The movie showing right now is called \"Night of the Gill-Breathers.\"",
+ "0013": "......Got it.",
+ "0014": "It's about a hero and his girlfriend who crash their bike and end up living their lives breathing through gills.",
+ "0015": "...I don't really get it.",
+ "0016": "......The Sun Theater. Big name, but it's a tiny theater!",
+ "0017": "...Got it.",
+ "0018": "I'll go ahead and have my grandpa get things ready, so bring the film.",
+ "0019": "Yeah, good idea. I'll do that. I'll head back to the apartment in Ikebukuro, then go to Sangenjaya.",
+ "0020": "See you later, then.",
+ "0021": "Yeah, see ya.",
+ "_notes": {
+  "0008": "NEW TERM: 太陽座 = the Sun Theater (literal, keeps the 'sunny name, unhappy endings' joke)",
+  "0012": "NEW TERM: えら呼吸の夜 = \"Night of the Gill-Breathers\" (a fake film title)"
+ }
+}

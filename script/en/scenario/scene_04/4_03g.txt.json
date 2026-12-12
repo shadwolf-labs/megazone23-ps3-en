@@ -1,0 +1,13 @@
+{
+ "0000": "Mira, can you cut this part for me?",
+ "0001": "Leave it to me! Oh, this part of the design is a bit off...",
+ "0002": "Oh, you're right!",
+ "0003": "It's fine, let's keep going! Just change it a little... See!",
+ "0004": "Mira, you're on a roll!",
+ "0005": "So are you, Ichiko!",
+ "0006": "All right! Let's charge right on through!!",
+ "0007": "...Looks like they're fine. Good!",
+ "_notes": {
+  "0007": "Plate says Ichiko but the voice (hi0580) and context are Hiroto's."
+ }
+}

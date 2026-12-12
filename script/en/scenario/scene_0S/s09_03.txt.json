@@ -1,0 +1,27 @@
+{
+ "0000": "Oh, Ayaka",
+ "0001": ".[l][r]",
+ "0002": "Ah, Hiroto",
+ "0003": ".[l][r]",
+ "0004": "Hm? \"Venue This Way\"? What's that you're holding?",
+ "0005": "There's a public taping today, so I'm on sign duty",
+ "0006": ".[l][r]",
+ "0007": "...Sounds rough",
+ "0008": ".[l][r]",
+ "0009": "The weather's nice today, huh",
+ "0010": ".[l][r]",
+ "0011": "Sure is warm",
+ "0012": ".[l][r]",
+ "0013": "And so",
+ "0014": "...[l][r]",
+ "0015": "Yeah",
+ "0016": "?[l][r]",
+ "0017": "It makes me sooo sleepy! Seriously...",
+ "0018": "...Well, I get how you feel...",
+ "0019": "Zzz...",
+ "0020": "Wait, she's asleep...",
+ "_notes": {
+  "0001": "Split lines as in s08_02 (closing punctuation + [l][r] in the next id).",
+  "0016": "Original: うん。 Turned into 'Yeah?' (prompting her to go on); the 'And so' line 0013 got '...' to lead into it."
+ }
+}

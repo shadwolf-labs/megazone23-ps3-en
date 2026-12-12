@@ -1,0 +1,6 @@
+{
+ "0000": "Initial Script Select",
+ "0001": "Area Select",
+ "0002": "Area Select",
+ "_notes": {"0000": "Debug menu labels (debug start / debug area select); probably never shown in normal play."}
+}

@@ -1,0 +1,1533 @@
+[
+ {
+  "ids": [
+   0
+  ],
+  "ja": "原作",
+  "en": "Original Work"
+ },
+ {
+  "ids": [
+   1
+  ],
+  "ja": "「MEGAZONE23」",
+  "en": null
+ },
+ {
+  "ids": [
+   2
+  ],
+  "ja": "製作",
+  "en": "Produced by"
+ },
+ {
+  "ids": [
+   3
+  ],
+  "ja": "株式会社あいどる",
+  "en": "Idol",
+  "note": "company name: the 1985 OVA's producer あいどる (Idol); not AIC"
+ },
+ {
+  "ids": [
+   4,
+   5
+  ],
+  "ja": "ビクター音楽産業株式会社",
+  "en": "Victor Musical Industries"
+ },
+ {
+  "ids": [
+   6
+  ],
+  "ja": "制作",
+  "en": "Production"
+ },
+ {
+  "ids": [
+   7
+  ],
+  "ja": "アートランド",
+  "en": "Artland"
+ },
+ {
+  "ids": [
+   8,
+   9
+  ],
+  "ja": "アートミック",
+  "en": "Artmic"
+ },
+ {
+  "ids": [
+   10
+  ],
+  "ja": "小野寺脩一",
+  "en": "Shuichi Onodera",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   11
+  ],
+  "ja": "須田英昭",
+  "en": "Hideaki Suda"
+ },
+ {
+  "ids": [
+   12
+  ],
+  "ja": "映像提供",
+  "en": "Footage"
+ },
+ {
+  "ids": [
+   13
+  ],
+  "ja": "OVA「MEGAZONE23」",
+  "en": null
+ },
+ {
+  "ids": [
+   14
+  ],
+  "ja": "キャスト",
+  "en": "Cast"
+ },
+ {
+  "ids": [
+   15
+  ],
+  "ja": "高中 ヒロト",
+  "en": "Hiroto Takanaka"
+ },
+ {
+  "ids": [
+   16,
+   17
+  ],
+  "ja": "成家 義哉",
+  "en": "Yoshiya Naruie",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   18
+  ],
+  "ja": "高中 由唯",
+  "en": "Yui Takanaka"
+ },
+ {
+  "ids": [
+   19,
+   20
+  ],
+  "ja": "大塚 恵子",
+  "en": "Keiko Otsuka"
+ },
+ {
+  "ids": [
+   21,
+   22
+  ],
+  "ja": "矢作 省吾",
+  "en": "Shogo Yahagi"
+ },
+ {
+  "ids": [
+   23,
+   24
+  ],
+  "ja": "久保田 雅人",
+  "en": "Masato Kubota"
+ },
+ {
+  "ids": [
+   25
+  ],
+  "ja": "B・D",
+  "en": "B.D.",
+  "note": "glossary spelling (original pixels read B·D)"
+ },
+ {
+  "ids": [
+   26,
+   27
+  ],
+  "ja": "柴田 光太郎",
+  "en": "Kotaro Shibata"
+ },
+ {
+  "ids": [
+   28
+  ],
+  "ja": "時祭 イヴ",
+  "en": "Eve Tokimatsuri"
+ },
+ {
+  "ids": [
+   29
+  ],
+  "ja": "iv",
+  "en": null
+ },
+ {
+  "ids": [
+   30
+  ],
+  "ja": "ココ",
+  "en": "Coco"
+ },
+ {
+  "ids": [
+   31,
+   32
+  ],
+  "ja": "柴田 秀勝",
+  "en": "Hidekatsu Shibata"
+ },
+ {
+  "ids": [
+   33,
+   34
+  ],
+  "ja": "夢叶 舞",
+  "en": "Mai Yumekano",
+  "note": "reading uncertain (family name 夢叶)"
+ },
+ {
+  "ids": [
+   35,
+   36
+  ],
+  "ja": "ひなた たまり",
+  "en": "Tamari Hinata",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   37
+  ],
+  "ja": "サリア",
+  "en": "Saria"
+ },
+ {
+  "ids": [
+   38,
+   39
+  ],
+  "ja": "花井 なお",
+  "en": "Nao Hanai"
+ },
+ {
+  "ids": [
+   40
+  ],
+  "ja": "荒井 みら",
+  "en": "Mira Arai"
+ },
+ {
+  "ids": [
+   41,
+   42
+  ],
+  "ja": "田中 まりか",
+  "en": "Marika Tanaka"
+ },
+ {
+  "ids": [
+   43
+  ],
+  "ja": "立花 イチコ",
+  "en": "Ichiko Tachibana"
+ },
+ {
+  "ids": [
+   44,
+   45
+  ],
+  "ja": "五十嵐 浩子",
+  "en": "Hiroko Igarashi"
+ },
+ {
+  "ids": [
+   46
+  ],
+  "ja": "千歳 綾香",
+  "en": "Ayaka Chitose"
+ },
+ {
+  "ids": [
+   47,
+   48
+  ],
+  "ja": "中川 里江",
+  "en": "Rie Nakagawa"
+ },
+ {
+  "ids": [
+   49
+  ],
+  "ja": "中川 真美",
+  "en": "Mami Nakagawa"
+ },
+ {
+  "ids": [
+   50,
+   51
+  ],
+  "ja": "日笠 陽子",
+  "en": "Yoko Hikasa"
+ },
+ {
+  "ids": [
+   52
+  ],
+  "ja": "小田 正宗",
+  "en": "Masamune Oda"
+ },
+ {
+  "ids": [
+   53,
+   54
+  ],
+  "ja": "堀江 一眞",
+  "en": "Kazuma Horie"
+ },
+ {
+  "ids": [
+   55
+  ],
+  "ja": "小田じい",
+  "en": "Old Man Oda"
+ },
+ {
+  "ids": [
+   56,
+   57
+  ],
+  "ja": "荒川 太朗",
+  "en": "Taro Arakawa"
+ },
+ {
+  "ids": [
+   58
+  ],
+  "ja": "TVプロデューサー",
+  "en": "TV Producer"
+ },
+ {
+  "ids": [
+   59,
+   60
+  ],
+  "ja": "御園 行洋",
+  "en": "Yukihiro Misono"
+ },
+ {
+  "ids": [
+   61
+  ],
+  "ja": "クラブのマスター",
+  "en": "Club Master",
+  "note": "glossary マスター = Master; 'Club Owner' would also fit"
+ },
+ {
+  "ids": [
+   62,
+   63
+  ],
+  "ja": "かつま ゆう",
+  "en": "Yu Katsuma"
+ },
+ {
+  "ids": [
+   64
+  ],
+  "ja": "オープニングテーマ",
+  "en": "Opening Theme"
+ },
+ {
+  "ids": [
+   65
+  ],
+  "ja": "「REAL」",
+  "en": "\"REAL\""
+ },
+ {
+  "ids": [
+   66
+  ],
+  "ja": "作詞",
+  "en": "Lyrics"
+ },
+ {
+  "ids": [
+   67
+  ],
+  "ja": "K.羽音",
+  "en": "K. Hane",
+  "note": "reading uncertain (羽音: Hane / Hanon / Haoto)"
+ },
+ {
+  "ids": [
+   68
+  ],
+  "ja": "作曲",
+  "en": "Music"
+ },
+ {
+  "ids": [
+   69
+  ],
+  "ja": "山本直市郎",
+  "en": "Naoichiro Yamamoto",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   70
+  ],
+  "ja": "編曲",
+  "en": "Arr."
+ },
+ {
+  "ids": [
+   71
+  ],
+  "ja": "山本直市郎",
+  "en": "Naoichiro Yamamoto",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   72
+  ],
+  "ja": "歌",
+  "en": "Vocals"
+ },
+ {
+  "ids": [
+   73
+  ],
+  "ja": "勝大(TOMO)",
+  "en": "Katsuhiro (TOMO)",
+  "note": "reading uncertain (勝大: Katsuhiro / Masahiro)"
+ },
+ {
+  "ids": [
+   74
+  ],
+  "ja": "挿入歌",
+  "en": "Insert Songs"
+ },
+ {
+  "ids": [
+   75
+  ],
+  "ja": "「次の僕に会うために」",
+  "en": "\"To Meet the Next Me\"",
+  "note": "title as used in the game's library"
+ },
+ {
+  "ids": [
+   76
+  ],
+  "ja": "作詞",
+  "en": "Lyrics"
+ },
+ {
+  "ids": [
+   77
+  ],
+  "ja": "K.羽音",
+  "en": "K. Hane",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   78
+  ],
+  "ja": "作曲",
+  "en": "Music"
+ },
+ {
+  "ids": [
+   79
+  ],
+  "ja": "山本直市郎",
+  "en": "Naoichiro Yamamoto",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   80
+  ],
+  "ja": "編曲",
+  "en": "Arr."
+ },
+ {
+  "ids": [
+   81
+  ],
+  "ja": "山本直市郎",
+  "en": "Naoichiro Yamamoto",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   82
+  ],
+  "ja": "歌",
+  "en": "Vocals"
+ },
+ {
+  "ids": [
+   83
+  ],
+  "ja": "勝大(TOMO)",
+  "en": "Katsuhiro (TOMO)",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   84
+  ],
+  "ja": "「Digital Lover」",
+  "en": "\"Digital Lover\""
+ },
+ {
+  "ids": [
+   85
+  ],
+  "ja": "歌",
+  "en": "Vocals"
+ },
+ {
+  "ids": [
+   86
+  ],
+  "ja": "iv",
+  "en": null
+ },
+ {
+  "ids": [
+   87
+  ],
+  "ja": "「誰よりも君がすき」",
+  "en": "\"I Love You More Than Anyone\"",
+  "note": "our translation of the song title (lit. 'I like you more than anyone')"
+ },
+ {
+  "ids": [
+   88
+  ],
+  "ja": "歌",
+  "en": "Vocals"
+ },
+ {
+  "ids": [
+   89
+  ],
+  "ja": "鈴木梨乃",
+  "en": "Rino Suzuki"
+ },
+ {
+  "ids": [
+   90
+  ],
+  "ja": "「あなたの白い月」",
+  "en": "\"Your White Moon\"",
+  "note": "our translation of the song title"
+ },
+ {
+  "ids": [
+   91
+  ],
+  "ja": "歌",
+  "en": "Vocals"
+ },
+ {
+  "ids": [
+   92
+  ],
+  "ja": "大塚恵子",
+  "en": "Keiko Otsuka"
+ },
+ {
+  "ids": [
+   93,
+   94
+  ],
+  "ja": "エンディングテーマ",
+  "en": "Ending Theme"
+ },
+ {
+  "ids": [
+   95
+  ],
+  "ja": "「LIFE」",
+  "en": "\"LIFE\""
+ },
+ {
+  "ids": [
+   96
+  ],
+  "ja": "歌",
+  "en": "Vocals"
+ },
+ {
+  "ids": [
+   97
+  ],
+  "ja": "iv",
+  "en": null
+ },
+ {
+  "ids": [
+   98,
+   99
+  ],
+  "ja": "エグゼクティブプロデューサー",
+  "en": "Executive Producer"
+ },
+ {
+  "ids": [
+   100,
+   101
+  ],
+  "ja": "井上 雅晴",
+  "en": "Masaharu Inoue"
+ },
+ {
+  "ids": [
+   102
+  ],
+  "ja": "プロデューサー",
+  "en": "Producer"
+ },
+ {
+  "ids": [
+   103,
+   104
+  ],
+  "ja": "高山 哲郎",
+  "en": "Tetsuro Takayama"
+ },
+ {
+  "ids": [
+   105,
+   106
+  ],
+  "ja": "チーフディレクター",
+  "en": "Chief Director"
+ },
+ {
+  "ids": [
+   107,
+   108
+  ],
+  "ja": "田崎 大輔",
+  "en": "Daisuke Tasaki"
+ },
+ {
+  "ids": [
+   109
+  ],
+  "ja": "ディレクター",
+  "en": "Directors"
+ },
+ {
+  "ids": [
+   110,
+   111
+  ],
+  "ja": "塩見 元",
+  "en": "Hajime Shiomi",
+  "note": "reading uncertain (元: Hajime / Gen)"
+ },
+ {
+  "ids": [
+   112,
+   113
+  ],
+  "ja": "石田 麻澄",
+  "en": "Masumi Ishida"
+ },
+ {
+  "ids": [
+   114
+  ],
+  "ja": "演出",
+  "en": "Scene Direction"
+ },
+ {
+  "ids": [
+   115,
+   116
+  ],
+  "ja": "外山 草",
+  "en": "So Toyama",
+  "note": "reading uncertain (草: So / Kusa)"
+ },
+ {
+  "ids": [
+   117
+  ],
+  "ja": "シナリオ",
+  "en": "Scenario"
+ },
+ {
+  "ids": [
+   118,
+   119
+  ],
+  "ja": "外山 草",
+  "en": "So Toyama",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   120,
+   121
+  ],
+  "ja": "中村 亮太",
+  "en": "Ryota Nakamura"
+ },
+ {
+  "ids": [
+   122
+  ],
+  "ja": "サウンド",
+  "en": "Sound"
+ },
+ {
+  "ids": [
+   123,
+   124
+  ],
+  "ja": "神保 直明",
+  "en": "Naoaki Jinbo"
+ },
+ {
+  "ids": [
+   125
+  ],
+  "ja": "メインプログラム",
+  "en": "Main Programming"
+ },
+ {
+  "ids": [
+   126,
+   127
+  ],
+  "ja": "小川 真史",
+  "en": "Masashi Ogawa",
+  "note": "reading uncertain (真史: Masashi / Shinji)"
+ },
+ {
+  "ids": [
+   128
+  ],
+  "ja": "プログラム",
+  "en": "Programming"
+ },
+ {
+  "ids": [
+   129,
+   130
+  ],
+  "ja": "大山 顕彦",
+  "en": "Akihiko Oyama"
+ },
+ {
+  "ids": [
+   131,
+   132
+  ],
+  "ja": "河津 慎介",
+  "en": "Shinsuke Kawazu"
+ },
+ {
+  "ids": [
+   133,
+   134
+  ],
+  "ja": "山中 史江",
+  "en": "Fumie Yamanaka"
+ },
+ {
+  "ids": [
+   135,
+   136
+  ],
+  "ja": "テクニカルアドバイザー",
+  "en": "Technical Advisor"
+ },
+ {
+  "ids": [
+   137,
+   138
+  ],
+  "ja": "渡邉 孝一",
+  "en": "Koichi Watanabe"
+ },
+ {
+  "ids": [
+   139
+  ],
+  "ja": "2Dグラフィック監修",
+  "en": "2D Graphics Supervisor"
+ },
+ {
+  "ids": [
+   140,
+   141
+  ],
+  "ja": "村松 茂樹",
+  "en": "Shigeki Muramatsu"
+ },
+ {
+  "ids": [
+   142
+  ],
+  "ja": "キャラクターデザイン/キャラクター原画",
+  "en": "Character Design / Character Art"
+ },
+ {
+  "ids": [
+   143,
+   144
+  ],
+  "ja": "横山 みかこ",
+  "en": "Mikako Yokoyama"
+ },
+ {
+  "ids": [
+   145
+  ],
+  "ja": "インターフェイス/タイトルロゴデザイン",
+  "en": "Interface / Title Logo Design"
+ },
+ {
+  "ids": [
+   146,
+   147
+  ],
+  "ja": "菅原 琢磨",
+  "en": "Takuma Sugawara"
+ },
+ {
+  "ids": [
+   148
+  ],
+  "ja": "2Dグラフィック",
+  "en": "2D Graphics"
+ },
+ {
+  "ids": [
+   149,
+   150
+  ],
+  "ja": "横山 みかこ",
+  "en": "Mikako Yokoyama"
+ },
+ {
+  "ids": [
+   151,
+   152
+  ],
+  "ja": "伴野 菜穂子",
+  "en": "Nahoko Tomono",
+  "note": "reading uncertain (伴野: Tomono / Banno)"
+ },
+ {
+  "ids": [
+   153,
+   154
+  ],
+  "ja": "小宮 遊",
+  "en": "Yu Komiya",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   155,
+   156
+  ],
+  "ja": "オリジナルメカニックデザイン",
+  "en": "Original Mecha Design"
+ },
+ {
+  "ids": [
+   157,
+   158
+  ],
+  "ja": "宮崎 真吉",
+  "en": "Shinkichi Miyazaki",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   159
+  ],
+  "ja": "3DCGデザイン",
+  "en": "3DCG Design"
+ },
+ {
+  "ids": [
+   160,
+   161
+  ],
+  "ja": "宮崎 真吉",
+  "en": "Shinkichi Miyazaki",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   162,
+   163
+  ],
+  "ja": "石田 豊長",
+  "en": "Toyonaga Ishida",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   164,
+   165
+  ],
+  "ja": "松永 達郎",
+  "en": "Tatsuro Matsunaga"
+ },
+ {
+  "ids": [
+   166
+  ],
+  "ja": "株式会社アイランドスタジオ",
+  "en": "Island Studio"
+ },
+ {
+  "ids": [
+   167,
+   168
+  ],
+  "ja": "小松 貴之",
+  "en": "Takayuki Komatsu"
+ },
+ {
+  "ids": [
+   169,
+   170
+  ],
+  "ja": "堰合 満",
+  "en": "Mitsuru Sekiai",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   171,
+   172
+  ],
+  "ja": "リー ウェイ",
+  "en": "Li Wei",
+  "note": "reading uncertain (Chinese name in katakana; could be Lee Wei)"
+ },
+ {
+  "ids": [
+   173,
+   174
+  ],
+  "ja": "赤嶺 彰吾",
+  "en": "Shogo Akamine"
+ },
+ {
+  "ids": [
+   175,
+   176
+  ],
+  "ja": "田黒 美佳",
+  "en": "Mika Taguro",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   177,
+   178
+  ],
+  "ja": "瀬下 紋未",
+  "en": "Ayami Seshita",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   179
+  ],
+  "ja": "バトルシステム",
+  "en": "Battle System"
+ },
+ {
+  "ids": [
+   180,
+   181
+  ],
+  "ja": "田崎 大輔",
+  "en": "Daisuke Tasaki"
+ },
+ {
+  "ids": [
+   182
+  ],
+  "ja": "バトルエフェクト",
+  "en": "Battle Effects"
+ },
+ {
+  "ids": [
+   183,
+   184
+  ],
+  "ja": "菅原 琢磨",
+  "en": "Takuma Sugawara"
+ },
+ {
+  "ids": [
+   185,
+   186
+  ],
+  "ja": "伴野 菜穂子",
+  "en": "Nahoko Tomono",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   187
+  ],
+  "ja": "ムービーエディター",
+  "en": "Movie Editors"
+ },
+ {
+  "ids": [
+   188,
+   189
+  ],
+  "ja": "小畑 敦彦",
+  "en": "Atsuhiko Obata"
+ },
+ {
+  "ids": [
+   190,
+   191
+  ],
+  "ja": "小森 弘之",
+  "en": "Hiroyuki Komori"
+ },
+ {
+  "ids": [
+   192,
+   193
+  ],
+  "ja": "安藤 徳志(ODDAC)",
+  "en": "Tokushi Ando (ODDAC)",
+  "note": "reading uncertain (徳志: Tokushi / Noriyuki)"
+ },
+ {
+  "ids": [
+   194,
+   195
+  ],
+  "ja": "グラフィックサポート",
+  "en": "Graphics Support"
+ },
+ {
+  "ids": [
+   196,
+   197
+  ],
+  "ja": "中村 龍徳",
+  "en": "Tatsunori Nakamura",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   198,
+   199
+  ],
+  "ja": "石川 優",
+  "en": "Yu Ishikawa",
+  "note": "reading uncertain (優: Yu / Masaru)"
+ },
+ {
+  "ids": [
+   200
+  ],
+  "ja": "ライセンス担当/制作進行",
+  "en": "Licensing / Production Manager"
+ },
+ {
+  "ids": [
+   201,
+   202
+  ],
+  "ja": "上杉 賢太郎",
+  "en": "Kentaro Uesugi"
+ },
+ {
+  "ids": [
+   203
+  ],
+  "ja": "マーケティング",
+  "en": "Marketing"
+ },
+ {
+  "ids": [
+   204,
+   205
+  ],
+  "ja": "柳川 恵",
+  "en": "Megumi Yanagawa"
+ },
+ {
+  "ids": [
+   206,
+   207
+  ],
+  "ja": "山口 陽介",
+  "en": "Yosuke Yamaguchi"
+ },
+ {
+  "ids": [
+   208
+  ],
+  "ja": "広報",
+  "en": "Publicity"
+ },
+ {
+  "ids": [
+   209,
+   210
+  ],
+  "ja": "真下 好",
+  "en": "Konomi Mashimo",
+  "note": "reading uncertain (好: Konomi / Yoshimi)"
+ },
+ {
+  "ids": [
+   211,
+   212
+  ],
+  "ja": "石川 優",
+  "en": "Yu Ishikawa",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   213
+  ],
+  "ja": "パッケージデザイン",
+  "en": "Package Design"
+ },
+ {
+  "ids": [
+   214,
+   215
+  ],
+  "ja": "水本 安弥子",
+  "en": "Ayako Mizumoto",
+  "note": "reading uncertain"
+ },
+ {
+  "ids": [
+   216,
+   217
+  ],
+  "ja": "鶴島 由記",
+  "en": "Yuki Tsurushima"
+ },
+ {
+  "ids": [
+   218
+  ],
+  "ja": "印刷進行",
+  "en": "Print Coordination"
+ },
+ {
+  "ids": [
+   219,
+   220
+  ],
+  "ja": "大宮 園子",
+  "en": "Sonoko Omiya"
+ },
+ {
+  "ids": [
+   221
+  ],
+  "ja": "サポート",
+  "en": "Support"
+ },
+ {
+  "ids": [
+   222,
+   223
+  ],
+  "ja": "東風輪 敬久",
+  "en": "Takahisa Kochiwa",
+  "note": "reading uncertain (rare family name 東風輪)"
+ },
+ {
+  "ids": [
+   224,
+   225
+  ],
+  "ja": "千葉 広隆",
+  "en": "Hirotaka Chiba"
+ },
+ {
+  "ids": [
+   226,
+   227
+  ],
+  "ja": "藤井 麗子",
+  "en": "Reiko Fujii"
+ },
+ {
+  "ids": [
+   228,
+   229
+  ],
+  "ja": "鈴木 みつえ",
+  "en": "Mitsue Suzuki"
+ },
+ {
+  "ids": [
+   230,
+   231
+  ],
+  "ja": "日高 康広",
+  "en": "Yasuhiro Hidaka"
+ },
+ {
+  "ids": [
+   232,
+   233
+  ],
+  "ja": "岸田 理絵",
+  "en": "Rie Kishida"
+ },
+ {
+  "ids": [
+   234,
+   235
+  ],
+  "ja": "斉藤 由希子",
+  "en": "Yukiko Saito"
+ },
+ {
+  "ids": [
+   236,
+   237
+  ],
+  "ja": "三上 景子",
+  "en": "Keiko Mikami"
+ },
+ {
+  "ids": [
+   238
+  ],
+  "ja": "録音スタジオ",
+  "en": "Recording Studio"
+ },
+ {
+  "ids": [
+   239
+  ],
+  "ja": "スタジオPOD",
+  "en": "Studio POD"
+ },
+ {
+  "ids": [
+   240
+  ],
+  "ja": "キャスティング",
+  "en": "Casting"
+ },
+ {
+  "ids": [
+   241,
+   242
+  ],
+  "ja": "柴田 勝俊",
+  "en": "Katsutoshi Shibata"
+ },
+ {
+  "ids": [
+   243
+  ],
+  "ja": "録音担当",
+  "en": "Recording Engineer"
+ },
+ {
+  "ids": [
+   244,
+   245
+  ],
+  "ja": "遠藤 智博",
+  "en": "Tomohiro Endo"
+ },
+ {
+  "ids": [
+   246
+  ],
+  "ja": "キャスティング協力(五十音順)",
+  "en": "Casting Support (in kana order)"
+ },
+ {
+  "ids": [
+   247,
+   248,
+   249
+  ],
+  "ja": "アールエムイー株式会社",
+  "en": "RME"
+ },
+ {
+  "ids": [
+   250,
+   251
+  ],
+  "ja": "株式会社アイムエンタープライズ",
+  "en": "I'm Enterprise"
+ },
+ {
+  "ids": [
+   252
+  ],
+  "ja": "株式会社ファンタイム",
+  "en": "Fantime",
+  "note": "reading uncertain (agency name: Fantime / Funtime)"
+ },
+ {
+  "ids": [
+   253
+  ],
+  "ja": "有限会社元氣プロジェクト",
+  "en": "Genki Project"
+ },
+ {
+  "ids": [
+   254,
+   255,
+   256
+  ],
+  "ja": "有限会社ストロベリーフィールズ",
+  "en": "Strawberry Fields"
+ },
+ {
+  "ids": [
+   257
+  ],
+  "ja": "有限会社トリトリオフィス",
+  "en": "Toritori Office"
+ },
+ {
+  "ids": [
+   258
+  ],
+  "ja": "有限会社プロジェクト・メガリス",
+  "en": "Project Megalith",
+  "note": "reading uncertain (メガリス: Megalith / Megaris)"
+ },
+ {
+  "ids": [
+   259
+  ],
+  "ja": "協力",
+  "en": "Cooperation"
+ },
+ {
+  "ids": [
+   260
+  ],
+  "ja": "株式会社えん",
+  "en": "EN",
+  "note": "as in the copyright line ©2007 EN・AIC"
+ },
+ {
+  "ids": [
+   261
+  ],
+  "ja": "株式会社エイアンドジー",
+  "en": "A&G",
+  "note": "reading uncertain (company name in katakana)"
+ },
+ {
+  "ids": [
+   262
+  ],
+  "ja": "アールエムイー株式会社",
+  "en": "RME"
+ },
+ {
+  "ids": [
+   263
+  ],
+  "ja": "日経BP社",
+  "en": "Nikkei BP"
+ },
+ {
+  "ids": [
+   264
+  ],
+  "ja": "株式会社文化放送",
+  "en": "Nippon Cultural Broadcasting"
+ },
+ {
+  "ids": [
+   265
+  ],
+  "ja": "株式会社そら",
+  "en": "Sora",
+  "note": "reading uncertain (company name in hiragana)"
+ },
+ {
+  "ids": [
+   266
+  ],
+  "ja": "株式会社バンダイチャンネル",
+  "en": "Bandai Channel"
+ },
+ {
+  "ids": [
+   267
+  ],
+  "ja": "株式会社アトリエ彩",
+  "en": "Atelier Aya",
+  "note": "reading uncertain (彩: Aya / Sai)"
+ },
+ {
+  "ids": [
+   268
+  ],
+  "ja": "株式会社やまと",
+  "en": "Yamato"
+ },
+ {
+  "ids": [
+   269
+  ],
+  "ja": "スペシャルサンクス",
+  "en": "Special Thanks"
+ },
+ {
+  "ids": [
+   270,
+   271
+  ],
+  "ja": "小野 亮",
+  "en": "Ryo Ono"
+ },
+ {
+  "ids": [
+   272,
+   273
+  ],
+  "ja": "蝦名 恵二",
+  "en": "Keiji Ebina"
+ },
+ {
+  "ids": [
+   274
+  ],
+  "ja": "製作総指揮",
+  "en": "General Producers",
+  "note": "製作総指揮 is usually 'Executive Producer'; changed to avoid repeating the earlier role"
+ },
+ {
+  "ids": [
+   275,
+   276
+  ],
+  "ja": "佐藤 嘉晃(COMPILE HEART)",
+  "en": "Yoshiteru Sato (COMPILE HEART)"
+ },
+ {
+  "ids": [
+   277,
+   278
+  ],
+  "ja": "井上 雅晴(IVY ARTS)",
+  "en": "Masaharu Inoue (IVY ARTS)"
+ },
+ {
+  "ids": [
+   279
+  ],
+  "ja": "制作・販売",
+  "en": "Production & Sales"
+ },
+ {
+  "ids": [
+   280,
+   281
+  ],
+  "ja": "株式会社コンパイルハート",
+  "en": "Compile Heart"
+ },
+ {
+  "ids": [
+   282
+  ],
+  "ja": "開発",
+  "en": "Development"
+ },
+ {
+  "ids": [
+   283,
+   284
+  ],
+  "ja": "株式会社アイビー・アーツ",
+  "en": "Ivy-Arts"
+ },
+ {
+  "ids": [
+   285
+  ],
+  "ja": "COMPILE HEART (logo)",
+  "en": null
+ },
+ {
+  "ids": [
+   286
+  ],
+  "ja": "IDEA FACTORY (logo)",
+  "en": null
+ },
+ {
+  "ids": [
+   287
+  ],
+  "ja": "IVY-ARTS (logo)",
+  "en": null
+ },
+ {
+  "ids": [
+   288
+  ],
+  "ja": "ISLAND STUDIO (logo)",
+  "en": null
+ },
+ {
+  "ids": [
+   289
+  ],
+  "ja": "FONTWORKS (logo)",
+  "en": null
+ },
+ {
+  "ids": [
+   290
+  ],
+  "ja": "©2007 EN・AIC / COMPILE HEART",
+  "en": null
+ }
+]

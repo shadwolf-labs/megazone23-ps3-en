@@ -1,0 +1,15 @@
+{
+ "0000": "Then our station gets the exclusive on the next special...",
+ "0001": "Your station has the best ratings of any commercial network. That helps us too. You know what to air, of course...",
+ "0002": "Yes, nothing that criticizes the military at all... We'll subtly play up how wonderful the military is!",
+ "0003": "I'm counting on you",
+ "0004": ".[l][r]",
+ "0005": "Yes, leave it to us! However...",
+ "0006": "I know. Eve's new song will debut on this station",
+ "0007": ".[l][r]",
+ "0008": "Thank you very much! That alone will boost our ratings a lot!",
+ "0009": "...So the military and the TV station are in bed together...",
+ "_notes": {
+  "0003": "Split lines as in s08_02 (closing punctuation + [l][r] in the next id)."
+ }
+}

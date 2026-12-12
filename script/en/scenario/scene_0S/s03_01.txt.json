@@ -1,0 +1,31 @@
+{
+ "0000": "Welcome home, Master!",
+ "0001": "Oh, Ichiko.",
+ "0002": "Hiro-pon, you came! Odacchi's here too.",
+ "0003": "Hello, Hiroto.",
+ "0004": "Hey. Oda, are you always here?",
+ "0005": "No, only about five days a week. Do I really look like I come that often?",
+ "0006": "You do.",
+ "0007": "That's mean, Ichiko.",
+ "0008": "Well, it feels like you're always here whenever Ichiko's working.",
+ "0009": "We do run into each other a lot. Could it be fate?",
+ "0010": "Isn't 'fate' usually something girls say?",
+ "0011": "Not at all. I said it because it felt like fate.",
+ "0012": "Besides, if I don't call it fate, people might call me a stalker.",
+ "0013": "Maybe you really ARE Ichiko's stalker...",
+ "0014": "Wait, really?",
+ "0015": "Of course not. Please don't get swept along by what Ichiko says.",
+ "0016": "Honestly, now my precious fun time's been wasted.",
+ "0017": "Come on, don't say that.",
+ "0018": "Yeah, Ichiko's being nice enough to talk to you.",
+ "0019": "Oh, well. I'll be taking my leave.",
+ "0020": "Sure, see you.",
+ "0021": "Ichiko's gotta get back to work too. Take your time, Hiro-pon.",
+ "0022": "Nah, I'm heading home today. See you.",
+ "0023": "Have a safe trip, Master!",
+ "_notes": {
+  "0002": "NEW TERM: おだっち (Ichiko's/Ayaka's nickname for Masamune) = Odacchi",
+  "0004": "Hiroto calls Masamune by his surname 小田 = 'Oda' (as in the Japanese). Could be confused with Old Man Oda; change to 'Masamune' if preferred.",
+  "0000": "Maid cafe greeting ご主人様 = 'Master', the standard maid cafe rendering; unrelated to the club owner 'Master'."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "0000": "Huh? Hiroto, what's up?",
+ "0001": "Nah, wherever I went, nobody was around",
+ "0002": ".[l][r]",
+ "0003": "Heh, so you came back here",
+ "0004": ".[l][r]",
+ "0005": "Mira, no work today?",
+ "0006": "I've got the whole day off. I thought I'd relax at home for once",
+ "0007": ".[l][r]",
+ "0008": "I see. It's good to do that once in a while",
+ "0009": ".[l][r]",
+ "0010": "So I'll make dinner today",
+ "0011": ".[l][r]",
+ "0012": "Oh, I'm looking forward to it!",
+ "0013": "Yeah, I'll do my best!",
+ "_notes": {
+  "0001": "In the original script these lines are split: the text line, then a separate line '。[l][r]' with the closing period. Kept the split: text without the final period, and '.[l][r]' on the next id (KAG joins the two lines)."
+ }
+}

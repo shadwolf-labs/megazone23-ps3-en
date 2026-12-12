@@ -1,0 +1,29 @@
+{
+ "0000": "Can I ask you something? You said Yui Takanaka was shot... What happened?",
+ "0001": "What happened to Yui? ...Don't tell me...",
+ "0002": "She's okay! She's alive! She hasn't regained consciousness yet, though.",
+ "0003": "[l][r]",
+ "0004": "...I see. You must be worried...",
+ "0005": "So what are your parents doing now, Mira?",
+ "0006": "They died...",
+ "0007": "...Sorry.",
+ "0008": "No, it's okay. I have this little one. My mom and dad left him to me. His name's Myu.",
+ "0009": "Your parents were biologists. Why would the military go after them?",
+ "0010": "...I don't know. Maybe they wanted to make biological weapons. But Mom and Dad refused, so...",
+ "0011": "Is that why you sing songs on the street that get you in trouble with the military?",
+ "0012": "That's part of it, but I just love singing. I sing because I love it.",
+ "0013": "Maybe it's because I grew up watching Eve. Say what you want, but Eve is so wonderful when she sings.",
+ "0014": "[l][r]",
+ "0015": "I admired how Eve shines and moves people like that. Her songs gave me strength too.",
+ "0016": "When my parents died and I was lonely, Eve's songs were there to give me strength...",
+ "0017": "I thought it'd be amazing if I could become a musician like that... I've got a long way to go, but that's my dream.",
+ "0018": "You looked like you were shining plenty to me.",
+ "0019": "Thank you, Mr. Hiroto!",
+ "0020": "Just Hiroto's fine. Call me Hiroto!",
+ "0021": "Okay, thanks, Hiroto.",
+ "_notes": {
+  "0003": "Japanese '。[l][r]' split-off period; sentence completed in the line before, tags kept. Same for 0014.",
+  "0008": "Myu (ミュー) is Mira's pet; gender not stated here, used 'him'. Please check.",
+  "0019": "ヒロトさん -> 'Mr. Hiroto' to keep the joke of the next line (he asks her to drop the formality)."
+ }
+}

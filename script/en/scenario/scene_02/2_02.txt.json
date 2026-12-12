@@ -1,0 +1,19 @@
+{
+ "0000": "...Well, now that it's come to this, there's no helping it...",
+ "0001": "I'll walk you through how to use this thing. I won't explain it twice, so pay attention.",
+ "0002": "Yeah, I owe you one.",
+ "0003": "Rev limit's 18,000 rpm, top speed 350 km/h... It leaves an F1 car in the dust.",
+ "0004": "No way...",
+ "0005": "And as you know, this is no ordinary bike.",
+ "0006": "Bike mode is called the Maneuver Craft, and robot mode is the Maneuver Slave.",
+ "0007": "In Slave mode, you can move it almost entirely by thought control. It's a real monster...",
+ "0008": "And sitting at its heart is a black box that even I can't figure out.",
+ "0009": "Well, give it a ride.",
+ "0010": "Yeah.",
+ "0011": "Amazing... This thing really is a monster...",
+ "0012": "The rest is up to you. Show me you can handle it.",
+ "0013": "Thanks, Coco.",
+ "_notes": {
+  "0006": "NEW TERM: マニューバ・クラフト = Maneuver Craft; NEW TERM: マニューバ・スレイブ = Maneuver Slave (スレイブ形態 = Slave mode)"
+ }
+}

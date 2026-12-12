@@ -1,0 +1,31 @@
+{
+ "0000": "Keep pushing! Drive 'em back!!",
+ "0001": "Ready the tear gas! Arrest anyone who resists, no mercy!!",
+ "0002": "Don't back down! There's more of us than them!!",
+ "0003": "Ahh, man, they're at it again. Akihabara's had a lot of run-ins with the military lately. Guess it's that kind of lively town.",
+ "0004": "Now, the meeting place was \"Ai-Ai Bee Cafe\"...",
+ "0005": "Hey! Are you Hiroto? ...You're Hiroto, right?",
+ "0006": "Ichiko? Sorry I kept you waiting.",
+ "0007": "Not at all. You came, and that's plenty.",
+ "0008": "Who are you?",
+ "0009": "It's Ichiko! Didn't you come to pick Ichiko up?",
+ "0010": "...Ichiko?",
+ "0011": "Yep, it's Ichiko! Nice to meetcha!",
+ "0012": "\"Kinda cute\"? More like totally cute.",
+ "0013": "Okaaay, let's go! To Roppongi! If we hang around, we'll get caught in the crossfire!",
+ "0014": "Okay! Let's roll.",
+ "0015": "Thanks! Let's gooo!",
+ "0016": "I'm not a taxi, you know.",
+ "0017": "No complaining! You're a guy, aren't you?",
+ "0018": "Yeah, yeah...",
+ "0019": "That's sure a weird outfit, though...",
+ "0020": "Is it? Isn't it cute?",
+ "0021": "I wouldn't know.",
+ "0022": "We're going to Roppongi?",
+ "0023": "There's an Eve concert. My friends are waiting, too.",
+ "_notes": {
+  "0005": "Plate is ??? (Ichiko before she introduces herself).",
+  "0006": "The choice comments (1: 'quite a unique outfit', 2: 'ugh, tacky...', 3: '...Ichiko?') do not match the spoken lines; translated the spoken lines.",
+  "0012": "Callback to Mira's まあまあ、イケメン in 1_03 0082 ('kinda cute')."
+ }
+}

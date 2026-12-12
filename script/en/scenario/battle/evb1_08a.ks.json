@@ -1,0 +1,14 @@
+{
+ "0000": "Attention, pilot of the Garland. Cease all useless resistance,",
+ "0001": "dismount at once, surrender, and abandon the Garland. I repeat!",
+ "0002": "Shut up! I'll leave you in the dust!",
+ "0003": "Wh-What!?",
+ "0004": "...You want me to fight?",
+ "0005": "If you resist, we will attack immediately!",
+ "0006": "I can't hand this thing over yet!",
+ "0007": "Fool! You think you can defy our army!?",
+ "0008": "Fine, then I'll defy you all the way! Bring it on!",
+ "_notes": {
+  "0000": "Japanese splits one sentence over 0000/0001 (same message, animation between); English split the same way."
+ }
+}

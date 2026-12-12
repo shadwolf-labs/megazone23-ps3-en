@@ -1,0 +1,17 @@
+# Original disc, test discs and patches: never commit
+*.iso
+*.ISO
+*.xdelta
+/test_*/
+# Anything extracted from the disc, and analysis output (screens, audio, transcripts, Ghidra)
+/work/
+/captures/
+/out/
+# Downloaded programs (emulator, firmware, Ghidra): not ours
+/dl/
+/devtools/
+# The game's Japanese script: the spreadsheet (script/en/ has the English)
+/script/*.xlsx
+# Python caches
+__pycache__/
+*.pyc

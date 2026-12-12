@@ -1,0 +1,113 @@
+{
+ "_notes": "Movie subtitles: [start s, end s, English] from Whisper timings (work/asr). Speakers: mv10 Hiroto, mv13 Flagga Unit radio, mv14 soldier radio, mv16 Saria. mv04: the game's own Japanese captions (trailer) covered by black boxes with English; items may carry a 5th value = layer.",
+ "mv10": [
+  [
+   2.38,
+   4.58,
+   "I'm in a hurry! Out of my way!"
+  ],
+  [
+   11.07,
+   12.4,
+   "Let's do this!"
+  ]
+ ],
+ "mv13": [
+  [
+   0.4,
+   4.08,
+   "This is the Flagga Unit! Target confirmed! Commencing attack!"
+  ]
+ ],
+ "mv14": [
+  [
+   0.44,
+   4.3,
+   "Target sighted. Block its path. Stop it, then attack."
+  ]
+ ],
+ "mv16": [
+  [
+   0.0,
+   1.9,
+   "Thanks for last time."
+  ],
+  [
+   3.72,
+   5.8,
+   "Today we settle this!"
+  ]
+ ],
+ "mv04": [
+  [
+   6.85,
+   8.68,
+   "{\\an7\\pos(285,305)\\1c&H000000&\\1a&H00&\\bord0\\shad0\\p1}m 0 0 l 715 0 715 110 0 110{\\p0}",
+   "Sub",
+   0
+  ],
+  [
+   6.85,
+   8.68,
+   "{\\an5\\pos(642,360)\\fs58}The hidden truth",
+   "Sub",
+   1
+  ],
+  [
+   11.44,
+   13.0,
+   "{\\an7\\pos(285,305)\\1c&H000000&\\1a&H00&\\bord0\\shad0\\p1}m 0 0 l 715 0 715 115 0 115{\\p0}",
+   "Sub",
+   0
+  ],
+  [
+   11.44,
+   13.0,
+   "{\\an5\\pos(642,362)\\fs58}A world laid bare",
+   "Sub",
+   1
+  ],
+  [
+   30.0,
+   33.45,
+   "{\\an7\\pos(95,262)\\1c&H000000&\\1a&H00&\\bord0\\shad0\\p1}m 0 0 l 1085 0 1085 206 0 206{\\p0}",
+   "Sub",
+   0
+  ],
+  [
+   30.0,
+   33.45,
+   "{\\an5\\pos(637,365)\\fs54}The world we believed was real\\Nwas almost entirely fiction",
+   "Sub",
+   1
+  ],
+  [
+   33.47,
+   37.04,
+   "{\\an7\\pos(355,428)\\1c&H000000&\\1a&H00&\\bord0\\shad0\\p1}m 0 0 l 415 0 415 46 0 46{\\p0}",
+   "Sub",
+   0
+  ],
+  [
+   33.47,
+   37.04,
+   "{\\an5\\pos(562,451)\\fs28}Real ~Song of Truth~",
+   "Sub",
+   1
+  ],
+  [
+   37.07,
+   39.6,
+   "{\\an7\\pos(100,318)\\1c&H000000&\\1a&H00&\\bord0\\shad0\\p1}m 0 0 l 1075 0 1075 84 0 84{\\p0}",
+   "Sub",
+   0
+  ],
+  [
+   37.07,
+   39.6,
+   "{\\an5\\pos(637,360)\\fs52}We are being tested by our times",
+   "Sub",
+   1
+  ]
+ ]
+}

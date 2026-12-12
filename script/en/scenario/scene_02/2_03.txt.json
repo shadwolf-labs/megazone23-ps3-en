@@ -1,0 +1,20 @@
+{
+ "0000": "My apologies! We lost the blue Garland we were pursuing. We believe someone helped it escape.",
+ "0001": "It's bound to show itself sooner or later. Once found, secure it and bring in the pilot, Hiroto Takanaka, with the Garland.",
+ "0002": "Understood.",
+ "0003": "I'm counting on you, Lieutenant Saria.",
+ "0004": "Report on the progress of the Eve Program analysis.",
+ "0005": "Of the parts of the Eve Program that interfere with Bahamut's control, we've now cut off 86%.",
+ "0006": "However, we still can't pinpoint several of the intrusion routes it uses for forced access.",
+ "0007": "We're loading the program to slow its execution while we search the problem sections, but...",
+ "0008": "We've confirmed that a personality program does exist in part of it.",
+ "0009": "I already know that. So, have you found it?",
+ "0010": "No, sir. We haven't located the personality program yet, so we can't begin analyzing it.",
+ "0011": "A personality is always changing. In other words, it grows. Program or not, don't expect it to keep the same face.",
+ "0012": "Understood.",
+ "0013": "If the blue Garland interferes, how will Eve grow...?",
+ "_notes": {
+  "0003": "NEW TERM: サリア少尉 = Lieutenant Saria (少尉 is strictly Second Lieutenant).",
+  "0004": "NEW TERM: イヴ・プログラム = Eve Program; 人格プログラム = personality program"
+ }
+}

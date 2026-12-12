@@ -1,0 +1,20 @@
+{
+ "0000": "Hey, Coco. I'm here. Take a look at the Garland.",
+ "0001": "Mami, that's wrong! You use the FV cylinder there!",
+ "0002": "Hello~. About the Garland...",
+ "0003": "Don't go dropping parts! What if they get scratched?",
+ "0004": "It may be huge, but it's a delicate machine. Work carefully!",
+ "0005": "Even if it's a dummy, be careful! Handle it like you're touching the real Garland!",
+ "0006": "Yes!",
+ "0007": "...Looks like you haven't got the Garland's blueprints in your head yet, Mami.",
+ "0008": "No, I'm sorry.",
+ "0009": "Drill every bolt's type and position, and the wiring of every cable, into your head!",
+ "0010": "You won't always be fixing the Garland inside the shop!",
+ "0011": "Yes!",
+ "0012": "...Hang in there. I'll come back.",
+ "0013": "Hm? Did someone come in?",
+ "0014": "...I didn't notice anyone.",
+ "_notes": {
+  "0001": "The data gives the plate ヒロト for lines 0001-0011, but the voices are Coco (co) and Mami (ma); translated by voice."
+ }
+}

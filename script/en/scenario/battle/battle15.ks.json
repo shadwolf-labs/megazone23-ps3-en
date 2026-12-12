@@ -1,0 +1,13 @@
+{
+ "0000": "Hah, quit your pointless resistance!",
+ "0001": "Saria, done saying hello? Time to wrap it up.",
+ "0002": "Just a little more until the target is completely stopped!",
+ "0003": "You'll be seeing him plenty from now on. Withdraw.",
+ "0004": "...Roger.",
+ "0005": "You're a lucky one, huh! We'll call this one a draw for now! See ya!",
+ "0006": "Phew... Somehow I held my ground...",
+ "_notes": {
+  "0006": "Plate says Saria but the voice is Hiroto (hi0159); translated as Hiroto's line.",
+  "0003": "これから何度も会う: 'you will meet him many times from now on'."
+ }
+}

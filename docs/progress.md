@@ -1,0 +1,158 @@
+# Progress (Megazone 23 PS3)
+
+## 2026-12-11 - project set up, first look at the disc
+**Finished**
+- Read the earlier projects' guides; CLAUDE.md, NOTES.md, docs/ and REVIEW_LOG.md written the same way.
+- Disc surveyed: file list, PS3 encryption regions, Redump entry found (disc 100774, with its disc key).
+
+**Learned**
+- Our .iso is already decrypted (checksum differs from Redump; contents readable). Good for work.
+- Game data: one archive (DATA.IPH index with file names + DATA.IPK zlib data, DDS pictures), 20 PAMF movies,
+  the program EBOOT.BIN (signed, must be decrypted to study).
+
+**Next**
+- Get the tools (user approval first): RPCS3 (emulator, also decrypts EBOOT.BIN), PS3 firmware, an AES library
+  for Python (Redump check), Ghidra PS3 loader. Then: archive extractor, picture survey, text survey, movies.
+
+**Only the user can decide** (docs/PLAN.md "Still open")
+
+## 2026-12-11 (2) - PS3 tools in place
+**Finished**
+- User: repo github.com/shadwolf-labs/megazone23-ps3-en; tool downloads approved.
+- Redump check: our decrypted .iso, re-encrypted with Redump's disc key, matches Redump exactly
+  (tools/ps3/disccrypt.py). tools/ps3/iso_extract.py: all disc files in work/disc.
+- RPCS3 private copy with firmware 4.93; the game boots invisibly and F12 screenshots work (captures/boot).
+- EBOOT.BIN decrypted (RPCS3) and analysed in Ghidra with the PS3 scripts (out/ghidra/mz23.gpr).
+
+**Learned / didn't work**
+- The disc's own firmware (1.90) is too old for RPCS3.
+- RPCS3's pictures can't be captured from its window (white); its F12 screenshot works.
+- Ghidra's .bat can't be run from Git Bash in a folder with spaces: use PowerShell.
+
+**Next**
+- RPCS3 automation (tools/run.py for PS3): buttons by messages, F12 screenshots, memory reads (RPCS3 IPC/PINE
+  or GDB server: to check), save states.
+- Archive DATA.IPH/IPK: extractor (zlib), DDS -> PNG, picture and text survey (where the script lives).
+- Movies (PAMF): demux, look for burned-in text; speech recognition on movies and voices (find the Whisper
+  setup the other projects used).
+
+## 2026-12-12 - English in the game, script translation running
+**Finished**
+- Archive tools: extract (tools/ipk.py), rebuild (ipkpack.py), level-9 baseline (ipkbase.py) so the archive keeps
+  its size; test builds = patched .iso (tools/build.py, ~3 s). tools/run.py: invisible RPCS3 runs, key presses
+  (default keyboard pad), F12 screenshots.
+- Proof: English story text shows in the game (captures/t6: whole first scene, word-wrapped).
+- Message box measured (font advances, wrap limit); tools/textfit.py wraps and checks English.
+- Story script extracted (tools/scriptx.py: 5,096 lines, 96,000 characters); glossary and translation brief
+  written; 8 helper agents translating (work/batches.json).
+- 2d\ pictures extracted; contact sheets work/sheets/ui_*.png.
+
+**Learned / didn't work**
+- KAG's [r], [locate], [eval reline], [font] and Config.tjs margins don't work in this PS3 build (native text box).
+- RPCS3 folder boot can't find the archive (case); RPCS3 can hang at the logos now and then: just retry.
+- Leaving an RPCS3 running ("keep") blocks the next run: run.py now stops earlier copies it started.
+
+**Next**
+- Pictures: name plates, area names, sector titles, pause/save/config/battle/cockpit/library pictures, title
+  credit; DDS writer (DXT1/DXT5).
+- Battle text box: check width; movies MV01-20: speech; boot warning screen.
+
+## 2026-12-12 (night) - whole script in English, pictures, movies started
+**Finished**
+- All story text translated (8 helpers, 4,625 lines in 208 files + 114 story choices), every line checked to fit
+  the 2-line box (tools/textfit.py); consistency pass (Hiro-pon, Odacchi, Supreme Commander, Atla, Attack
+  Points). tools/gen_script.py also handles sentences split over two script lines and the choices.
+- Pictures (tools/gen_pictures.py + tools/pics/*.py): name plates, area plates, chapter cards, boot notice,
+  pause menu, pop-up messages, controls help, title credit "Translation by shadwolf-labs" (mine); battle +
+  config, library (helpers); cockpit (helper still running).
+- Proof in the emulator: captures/t7 (English name plates), captures/t8 (auto-play from the start through the
+  opening, scene 1_01 and into the cockpit: English text and plates throughout).
+- Movies: soundtrack extractor for PS3 PAMF (tools/ps3/pamf_audio.py, LPCM). Whisper (shared install in
+  D:\claude\SubtitleEdit-Windows-x64): speech in MV10, MV13, MV14, MV16; songs in MV03, MV04, MV06, MV07.
+
+**Learned / didn't work**
+- Matching voice clips against the movie soundtrack (tools/movsync.py) found nothing: the movie voices are
+  separate recordings/mixes. Whisper timings are used instead.
+- The choice menu draws each [link] as its own bar (~500 screen px), not in the message box.
+
+**For the user to decide (when back)**
+- Wrong name plates in the original (several scenes show Hiroto's plate on other people's lines). Kept as is.
+- Names: Mai Yumekano (夢叶舞 reading), "Vahla Noir"/"Enou" (ヴァラノワール/エンオウ, a game Ichiko cosplays),
+  "Ai-Ai Bee Cafe" (あいあい＠び～カフェ), Saria's Mech, library romaji line removed under the big names.
+- Title logo kept in Japanese (it is the logo); say if you want "Blue Garland" added.
+
+**Next**
+- Test whether text can be shown over a playing movie (test build t9) -> movie subtitles for MV10/13/14/16.
+- Cockpit pictures; full check run t10; review states for the user.
+
+## 2026-12-12 (later) - movie subtitles, ending credits, cockpit pictures, spreadsheet
+**Finished**
+- Movie subtitles burned into the movies (text from the script can't show over a movie: test t9 showed it
+  appears only after the movie ends). New game-independent tools: tools/ps3/pamf_mux.py (rebuilds a PS3 PAMF
+  movie around new video, keeps the original sound packets; remuxing the original reproduces its index
+  packets exactly) and tools/ps3/pamf_burn.py (draw subtitles, re-encode in the same shape, same file size).
+  MV10, MV13, MV14, MV16 done. Proof: captures/t11 (RPCS3 plays MV13 then MV10 with the English subtitles
+  and the game carries on to the next movie). Sound in sync: assumed, not yet heard (screenshots only).
+- Ending credits (MV06): roll measured (67 px per 30 frames), all 291 Japanese text boxes found, translated by
+  a helper (script/en/credits_mv06.json), drawn as English on black boxes that scroll with the roll
+  (tools/mv06_credits.py; previews work/movies/mv06/en_*.png). Proof: captures/t13 (RPCS3 plays the whole
+  190 s ending with the English credits scrolling in step, no Japanese left visible, then the game goes on).
+- Proof of the full build: captures/t12 (all pictures, no test shortcuts; 300 auto-presses from New Game):
+  English text, name plates, area plate "Roppongi", and the cockpit screen fully English (menu, AREA,
+  route list, SYSTEM "Destination / Are you sure?", information ticker).
+- Test discs t1-t11 deleted (replaced by t12 = full game, t13 = ending credits test with a shortcut).
+- Cockpit pictures (helper): menu buttons, AREA plates, place lists, route map, Machine Monitor, command
+  names and help lines (tools/pics/cockpit.py). New words in docs/GLOSSARY.md.
+- script/MZ23_script.xlsx (tools/export_xlsx.py): 5,096 story lines with Japanese and English, choices,
+  movie subtitles, credits.
+- Test overrides moved from work/mod to work/mod_tests (not in builds any more).
+
+**For the user to decide (when back)**
+- Credits: 29 name readings marked uncertain in the Credits sheet of the spreadsheet (column Note), e.g.
+  成家義哉 Yoshiya Naruie, K.羽音 K. Hane; song titles "I Love You More Than Anyone" (誰よりも君がすき) and
+  "Your White Moon" (あなたの白い月); 製作 "Produced by" / 制作 "Production"; "Arr." for 編曲 (space).
+- Cockpit: each menu button shows the English twice (big label + the game's small English subtitle, e.g.
+  "Route Select" over "ROUTE SELECT"); 待機タイプ "Standby Type" or "Defense Type"; one help line shortened
+  to fit ("Fires large-caliber gunpowder piercing rounds.").
+
+**Learned / didn't work**
+- A long ffmpeg -force_key_frames "expr:" formula fails for movies with many GOPs, and x264's qpfile is
+  ignored when run from ffmpeg; a plain list of times (just before each GOP start) works.
+
+**Next**
+- Check in the emulator the parts auto-play hasn't reached: a battle (message window width, command plates),
+  library, configuration, save/load, boot notice (it did not appear on this boot; probably shown only in
+  some situations). Title screen credit "Translation by shadwolf-labs" confirmed (captures/t12/b20.png).
+- Company logos at boot (Compile Heart, EN Planning) carry small Japanese company names: kept, they are logos. Needs save states or deeper auto-play.
+- Listen to one subtitled movie to confirm the sound is still in sync (screenshots can't prove it).
+
+## 2026-12-12 (morning) - full sweep for Japanese text and voice (user asked)
+**Finished**
+- User decisions: credit readings, song titles and "Standby Type" kept as I had them; cockpit buttons keep
+  the English twice.
+- Swept all 5,631 archive pictures (contact sheets work/sheets/all, work/sheets/left), all movies (a frame
+  every 2 s, work/movscan), disc icons, the program (no Japanese text in it) and every script file.
+- Found and fixed: chapter card "- Military Command -" was on the wrong file (card 09 stayed Japanese).
+- New English pictures: construction banner, "BREAKING NEWS" street screen, Ayaka's ID card
+  (tools/pics/scenery.py). MV04 trailer: 5 Japanese captions covered with English on black boxes.
+- Proof: captures/t14 (shortcut test: card, banner, screen, ID card, MV04 captions all English in RPCS3, then
+  the game carries on); captures/t15 (full build: boots, title credit, story in English).
+- Test discs: t12 deleted (replaced by t15 = full game). Kept: t13 (ending credits test), t14 (picture test).
+
+**Learned / didn't work**
+- The first inpaint pass on the ID card left grey smears along her thumb: the fill must not take colour from
+  the thumb's outline (fill(..., nosrc=)).
+- Changing tools/movie_ass.py makes every movie rebuild (tool timestamps); its timestamp was set back because the
+  change (optional layer number) does not alter the other movies' subtitles.
+
+**For the user to decide (when back)**
+- Library voice samples: the Library's character pages play 5 voice lines per character (91 in all) with no
+  text on screen. These lines are subtitled where they occur in the story; the Library itself has no place for
+  text. Options: (a) leave as is (recommended for now: it is a bonus gallery and every line is subtitled in the
+  story); (b) I try adding a caption panel to each character page (layout files only, untested whether the
+  game's layout system allows a per-voice caption; may need several test discs).
+- Shop signs in the street backgrounds (e.g. 中山, 激安, bike shop posters) are left in Japanese as scenery.
+
+**Next**
+- Emulator checks auto-play hasn't reached: a battle, library, configuration, save/load, boot notice.
+- Listen to one subtitled movie for sound sync.

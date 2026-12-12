@@ -1,0 +1,21 @@
+{
+ "0000": "Welcome home, Master!",
+ "0001": "So this is a maid cafe... It sure is its own little world. Hm, the guy over there must be...",
+ "0002": "Are you Oda?",
+ "0003": "Which would make you Hiroto?",
+ "0004": "Hiroto Takanaka. Nice to meet you.",
+ "0005": "Uh, nice to meet you. I'm Masamune Oda. How did you know it was me?",
+ "0006": "\"A cute guy who looks bored staring at his laptop.\" I spotted you right away.",
+ "0007": "Uh, I see...",
+ "0008": "Sorry to rush you, but...",
+ "0009": "Right. I already called ahead. Not a single customer today either, so any time is fine, he says.",
+ "0010": "Great, thanks. If I'd known, I would've brought the film. Where's the theater?",
+ "0011": "Sangenjaya.",
+ "0012": "I came on my bike, so tell me how to get there.",
+ "0013": "Sure, no problem.",
+ "0014": "Have a safe trip, Master!",
+ "_notes": {
+  "0000": "ご主人様 rendered as 'Master' (maid cafe greeting); not the cafe owner 'Master' of the glossary.",
+  "0005": "NEW TERM: 小田正宗 = Masamune Oda"
+ }
+}

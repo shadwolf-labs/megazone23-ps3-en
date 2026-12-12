@@ -1,0 +1,22 @@
+{
+ "0000": "Eeeek!!",
+ "0001": "Huh? Ayaka",
+ "0002": ".[l][r]",
+ "0003": "Hiroto! What's up?",
+ "0004": "I could ask you that. You look pretty frantic",
+ "0005": "...[l][r]",
+ "0006": "We're using kusaya on the show! But this is Odaiba! Where am I supposed to buy kusaya!?",
+ "0007": "That's about the last thing you'd find around here",
+ "0008": "...[l][r]",
+ "0009": "Right!! If I go to that apartment building, maybe somebody there has some!?",
+ "0010": "So that's why you're in a hurry",
+ "0011": ".[l][r]",
+ "0012": "Yup! Sorry, Hiroto!",
+ "0013": "Sounds rough",
+ "0014": "...[l][r]",
+ "_notes": {
+  "0000": "Plate ??? (voice ay): Ayaka before she is seen.",
+  "0001": "Split lines as in s08_02: the following id holds the original line's closing punctuation plus [l][r]. Where the Japanese ends in ......, the dots were moved to that id.",
+  "0006": "くさや (kusaya): pungent salted, dried fish from the Izu Islands. Kept as 'kusaya'; could be 'stinky dried fish' if preferred."
+ }
+}
