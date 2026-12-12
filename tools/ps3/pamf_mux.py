@@ -131,6 +131,8 @@ def mux(orig, new_es):
                     hdrdata = b"\x81\xc0\x0a" + ts_bytes(dts + (g["pts"] - g["dts"]), 3) + ts_bytes(dts, 1)
                     room = PACK - 14 - 6 - len(hdrdata)
             chunk = data[pos:pos + room]
+            if 0 < room - len(chunk) < 6 and len(chunk) > 6:   # a 1..5 byte gap can't hold a padding packet:
+                chunk = chunk[:-6]                            # leave the last 6 bytes for the next packet
             pes = b"\0\0\1\xe0" + struct.pack(">H", len(hdrdata) + len(chunk)) + hdrdata + chunk
             packs_g.append(("V", pes, first, pos, pos + len(chunk)))
             pos += len(chunk); first = False

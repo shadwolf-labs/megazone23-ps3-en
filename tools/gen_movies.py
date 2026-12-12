@@ -28,7 +28,8 @@ def build_disc():
         res[f"PS3_GAME/USRDIR/DATA_P/PAMF/{name}.PAM"] = dst
     # ending movie: English staff credits scrolling over the Japanese ones
     cj = os.path.join(ROOT, "script", "en", "credits_mv06.json")
-    if os.path.exists(cj) and not os.environ.get("NO_CREDITS"):
+    # off by default since 2026-12-12 (user: credits stay Japanese, keeps the patch small); MV06_CREDITS=1 to burn them
+    if os.path.exists(cj) and os.environ.get("MV06_CREDITS"):
         import mv06_credits
         dst = os.path.join(OUT, "MV06.PAM")
         newest = max(os.path.getmtime(cj), os.path.getmtime(mv06_credits.__file__), tools_t)

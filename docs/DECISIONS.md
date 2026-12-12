@@ -74,3 +74,7 @@ unless listed here. Each says how to reverse it.
    tools/pics/config.py.
 19. **Release = xdelta against the decrypted image** (user, 2026-12-12, option a). tools/release.py, tools/vcdiff.py
    (from the Harlock PS2 project, made streaming/numpy-fast). Patch + README.txt in work/release/.
+20. **Ending credits (MV06) left Japanese** (user, 2026-12-12): the English credits meant re-encoding the whole
+   3-minute movie (277 MB of the 402 MB patch). Patch now 125 MB. Live subtitles over movies are impossible
+   without new program code (test ovl). The English credit list stays in script/en/credits_mv06.json.
+   Reverse: build with MV06_CREDITS=1 (tools/gen_movies.py).

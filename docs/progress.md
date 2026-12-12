@@ -178,3 +178,12 @@
 
 **Next**
 - Battle, save/load and Library screens not yet seen in the emulator (pictures translated, unverified).
+
+## 2026-12-12 - patch size: can movie subtitles be live instead of burned in?
+- User finds the 402 MB patch too big and does not want lower-quality movies.
+- Test ovl (captures/ovl): nothing the game draws stays on screen while a movie plays, so the script can't
+  overlay subtitles. Live subtitles = adding drawing code to the program's movie player (big, uncertain).
+- Fix kept: tools/ps3/pamf_mux.py no longer fails when a packet would leave a 1-5 byte gap; pamf_burn has an
+  optional crf= (not used).
+- Waiting on the user: (a) re-encode only the subtitled seconds (rest of each movie byte-identical), credits
+  movie still ~277 MB; (b) same, credits left Japanese (~20-30 MB patch); (c) try the program change.

@@ -89,6 +89,9 @@ Also ICON0.PNG, ICON1.PAM, PIC0-2.PNG, SND0.AT3, PS3LOGO.DAT in PS3_GAME.
   comments for MV08 (hi1617-1620) are not in the movie.
 - Text from the script can NOT be shown over a movie: [playvideo]+[wv] blocks, anything after it appears once
   the movie has ended (test t9). So subtitles are burned into the movie pictures.
+- Pictures and message text already on screen are NOT shown over a playing movie either (test ovl, 2026-12-12:
+  a character picture and a text line shown before [playvideo] vanish while the movie plays and come back
+  after). Live subtitles would need new drawing code inside the program's movie player (EBOOT change).
 - Pack layout (all packs exactly 2048 bytes, mux rate constant in the pack header): a GOP starts a pack with
   [0xBB system header][0xBF GOP index][0xE0 PES with PTS+DTS+extension]; GOP index = 01 E0, u16 x4 = index (from
   the GOP's first pack, 0-based, audio packs counted) of the pack holding the last byte of the 1st..4th picture,

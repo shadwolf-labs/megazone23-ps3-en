@@ -15,7 +15,7 @@ def ff_path(p):
     return os.path.abspath(p).replace("\\", "/").replace(":", "\\:")
 
 
-def burn(orig_path, ass_path, out_path, work, overlay=None):
+def burn(orig_path, ass_path, out_path, work, overlay=None, crf=None):
     """overlay = (png path, x expression, y expression): a picture laid over the video before the subtitles,
     moved per frame (ffmpeg overlay expressions, n = frame number), e.g. a scrolling credits roll."""
     os.makedirs(work, exist_ok=True)
@@ -48,18 +48,18 @@ def burn(orig_path, ass_path, out_path, work, overlay=None):
         cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"] + inputs + [
                "-filter_complex", chain + "[v]", "-map", "[v]", "-frames:v", str(nframes),
                "-c:v", "libx264", "-profile:v", "high", "-level:v", "4.1", "-pix_fmt", "yuv420p",
-               "-preset", "slow", "-b:v", f"{kbps}k", "-force_key_frames", force, 
+               "-preset", "slow"] + (["-crf", str(crf)] if crf else ["-b:v", f"{kbps}k"]) + ["-force_key_frames", force,
                "-x264-params", x264, "-r", "30000/1001", "-f", "h264", out_es]
         subprocess.run(cmd, check=True)
         try:
             data, n = M.mux(o, open(out_es, "rb").read())
         except ValueError as e:
-            print(f"  {kbps} kbps: {e}"); kbps = int(kbps * 0.85); continue
+            print(f"  {kbps} kbps: {e}"); kbps = int(kbps * 0.85); crf = None; continue
         if len(data) <= len(o["data"]):
             open(out_path, "wb").write(data + b"\0" * (len(o["data"]) - len(data)))
-            print(f"  {os.path.basename(out_path)}: {nframes} frames, {kbps} kbps, packs {n}/{o['size']}")
+            print(f"  {os.path.basename(out_path)}: {nframes} frames, {'crf %s' % crf if crf else '%d kbps' % kbps}, packs {n}/{o['size']}")
             return True
-        print(f"  {kbps} kbps: too big by {len(data) - len(o['data'])} bytes"); kbps = int(kbps * 0.9)
+        print(f"  {kbps} kbps: too big by {len(data) - len(o['data'])} bytes"); kbps = int(kbps * 0.9); crf = None
     raise SystemExit("could not fit the movie")
 
 

@@ -19,8 +19,7 @@ illustrated adventure with voiced scenes, anime movies and Garland battles.
 - The whole story: every line of dialogue and narration, name plates, place names, choices
 - Menus and screens: configuration, save/load, the Library, the battle and cockpit displays, help lines
 - Chapter cards, and story text painted into pictures (a banner, a street screen, an ID card)
-- Movies: subtitles for all spoken dialogue, burned into the movies; English captions on the trailer;
-  the ending credits in English on black boxes
+- Movies: subtitles for all spoken dialogue, burned into the movies; English captions on the trailer
 
 Names follow the anime's English releases where they exist (Shogo Yahagi, Eve Tokimatsuri, B.D., Garland,
 Bahamut ...). Song lyrics are not subtitled.
@@ -48,7 +47,7 @@ The patch applies to the **decrypted** image of the Redump disc ([redump.org dis
 
    | CRC32 | MD5 | SHA-1 |
    |---|---|---|
-   | E3126840 | 535ebc4a74ff2d99ea5d3443ccdbe3a2 | 10ab4acd8fee5b18329a3119f6c059a28abaac7c |
+   | 51A4A87C | 7a93b453bdd7939440d089a1a789d4e3 | 8c28dc1ae57e20285cb0a24fdfaf88b02b8f74e0 |
 
 Play the patched image the usual way on a PlayStation 3 with custom firmware or HEN, or in RPCS3. Only the
 game's data files and movies change; the game program is untouched and the disc layout stays the original's.
@@ -57,6 +56,7 @@ game's data files and movies change; the game program is untouched and the disc 
 
 - Shop signs and adverts in the street scenes, logos, and the title logo stay as drawn.
 - The Library's character voice samples play without on-screen text (the same lines are subtitled in the story).
+- The ending movie's staff credits stay Japanese (translating them would make the patch about 280 MB larger).
 - The game's name in the PS3 system menu stays Japanese.
 
 Reports are welcome in [Issues](../../issues).
