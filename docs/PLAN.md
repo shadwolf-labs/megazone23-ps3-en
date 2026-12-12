@@ -10,7 +10,7 @@
 | 5 | Speech: movies MV01-MV20, in-game voice: speech recognition, then subtitles | done |
 | 6 | Check every screen in RPCS3 | mostly: story, movies, title, config; not yet battle, save/load, Library |
 | 7 | User reviews (two scenes per viewing), fixes | movies reviewed 2026-12-12; user tests on real PS3 |
-| 8 | Patch v1.0, GitHub release (ask first) | 125 MB patch + README ready, local git commits; push/release waits for the user |
+| 8 | Patch v1.0, GitHub release (ask first) | done 2026-12-12: github.com/shadwolf-labs/megazone23-ps3-en releases/tag/v1.0 |
 
 ## Decisions made by the user
 1. Repo: https://github.com/shadwolf-labs/megazone23-ps3-en (2026-12-11). Push only when they say so.

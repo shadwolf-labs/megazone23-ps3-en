@@ -191,3 +191,9 @@
   re-encode. work/release/ holds the 125 MB v1.0 patch + README.txt; test_v1.0 = matching disc.
 - Still for the user: go-ahead to push to GitHub and publish v1.0 (or after their real-PS3 test); PS3 menu
   name (PARAM.SFO) Japanese or English.
+
+## 2026-12-12 - v1.0 published (user: "publish now")
+- Pushed to github.com/shadwolf-labs/megazone23-ps3-en (main) and released v1.0 with the 125 MB patch +
+  README.txt; the uploaded patch was downloaded again and is byte-identical.
+- Next: user's real-PS3 test of test_v1.0/MZ23_v1.0.iso (battle, save/load, Library, movies); fixes -> v1.0.1.
+- Open: PS3 menu name (PARAM.SFO) Japanese or English.
