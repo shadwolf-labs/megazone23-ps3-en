@@ -198,4 +198,5 @@
 - Next: user's real-PS3 test of test_v1.0/MZ23_v1.0.iso (battle, save/load, Library, movies); fixes -> v1.0.1.
 - Open: PS3 menu name (PARAM.SFO) Japanese or English.
 - v1.0.1 (2026-12-12): PS3 menu name English (checked: RPCS3 log "Title: Megazone 23: Aoi Garland", game boots).
-  Patch work/release/...v1.0.1.xdelta, disc test_v1.0.1 (test_v1.0 deleted). Not yet published: user decides.
+  Patch work/release/...v1.0.1.xdelta, disc test_v1.0.1 (test_v1.0 deleted). Published as Latest (user), upload verified.
+- Next: user tests test_v1.0.1 on a real PS3; fixes -> v1.0.2.
