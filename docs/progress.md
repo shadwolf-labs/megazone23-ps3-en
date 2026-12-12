@@ -200,3 +200,12 @@
 - v1.0.1 (2026-12-12): PS3 menu name English (checked: RPCS3 log "Title: Megazone 23: Aoi Garland", game boots).
   Patch work/release/...v1.0.1.xdelta, disc test_v1.0.1 (test_v1.0 deleted). Published as Latest (user), upload verified.
 - Next: user tests test_v1.0.1 on a real PS3; fixes -> v1.0.2.
+
+## 2026-12-12 - cleanup (user asked)
+- Deleted (13 GB): old test discs test_base/test_cal, temporary build files, credits-movie work files (frames,
+  burned MV06 - rebuildable with MV06_CREDITS=1; items.json + overlay.png kept), movie encode intermediates and
+  audio, survey sheets/frames/previews, decoded voice clips, the v1.0 patch (on GitHub), old test screenshots
+  (kept: t14, ovl, v10*, rd1/rd2, v101 as proof).
+- Kept: original .iso, test_v1.0.1, work/disc + ipk + base + movies/burn + script_ja + eboot (needed to build),
+  captures/rpcs3, dl/ and devtools/ (installers, Ghidra: re-download would need asking).
+- Checked: a fresh build after cleanup is byte-identical to v1.0.1 (MD5 5eeaa8d9...).
