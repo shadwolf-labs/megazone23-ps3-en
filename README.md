@@ -5,7 +5,7 @@ the Sony PlayStation 3, by **shadwolf-labs**. A story game set in the world of t
 illustrated adventure with voiced scenes, anime movies and Garland battles.
 
 **Current version: 1.0.2** (movie subtitles are now drawn by the game over the original, untouched movies; the patch is
-14 MB instead of 125 MB). Download it from [Releases](../../releases/latest).
+11.5 MB instead of 125 MB). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
 
