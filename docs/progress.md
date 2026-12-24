@@ -209,3 +209,19 @@
 - Kept: original .iso, test_v1.0.1, work/disc + ipk + base + movies/burn + script_ja + eboot (needed to build),
   captures/rpcs3, dl/ and devtools/ (installers, Ghidra: re-download would need asking).
 - Checked: a fresh build after cleanup is byte-identical to v1.0.1 (MD5 5eeaa8d9...).
+
+## 2026-12-24 - live subtitles over the original movies (user asked: no re-encoded movies)
+**Finished**
+- The game program now draws the movie subtitles itself (tools/eboot_subs.py, details in NOTES.md); all movies stay
+  identical to the original disc. Patch 14.3 MB instead of 125 MB (measured, not released). Build: `build.py NAME` (now the default).
+- Checked in RPCS3: MV04/10/13/14/16 (captures/ls1, ls2, ck_ls1: right frame, place and text, tools/subsync.py);
+  skip and replay in mid-subtitle; 480p and 1080p (subtitles right in all shots taken; some later shots missed).
+- Movie picture stood still for seconds in some runs with screenshots; also once with the original program
+  (captures/ck_ls0). Hands-off runs f1_ls0 (original) and f2_ls1 (ours): 7 movies each, same timing, no freeze.
+- User tested test_ps3test on a real PS3 with CFW (2026-12-24): starts, "everything's fine and looks good".
+**Not checked**
+- HEN, other CFW versions. The program's header signature is not renewed. If it does not start: re-sign
+  (needs the curve data or a signing tool: ask the user before downloading).
+**Next**
+- v1.0.2 published 2026-12-24 (user: "publish now"); disc test_v1.0.2. Next: user reports on battles, save/load, Library.
+- Older test discs deleted (user asked); the original .iso and test_v1.0.2 kept.

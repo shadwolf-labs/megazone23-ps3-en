@@ -80,3 +80,5 @@ unless listed here. Each says how to reverse it.
    Reverse: build with MV06_CREDITS=1 (tools/gen_movies.py).
 21. **PS3 menu name in English** (user, 2026-12-12): PARAM.SFO TITLE = "Megazone 23: Aoi Garland" (tools/ps3/sfo.py,
    set in tools/build.py). v1.0.1. Reverse: remove the PARAM.SFO lines in build.py.
+22. **Movie subtitles drawn by the game program instead of burned in** (user, 2026-12-24; replaces 13): movies are the
+   original files, EBOOT.BIN is changed (tools/eboot_subs.py). Reverse: `build.py NAME --burned-movies`.

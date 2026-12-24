@@ -121,3 +121,23 @@ Also ICON0.PNG, ICON1.PAM, PIC0-2.PNG, SND0.AT3, PS3LOGO.DAT in PS3_GAME.
 - xx0001/0002/0008 = laughter / applause / clapping sound effects played via [voice]; xx0003-0019 unused.
 - MV04 (trailer, scene 3_03e) has burned-in Japanese captions at 6.9-8.7, 11.4-13.0, 30.0-33.5, 33.5-37.0
   (REAL logo subtitle), 37.1-39.6 s.
+
+## Live movie subtitles (2026-12-24, tools/eboot_subs.py)
+- Movies are played with Sony's cellSail; the game draws every frame itself: FUN_0005b798 gets the frame
+  (cellSailGraphicsAdapterGetFrame) and calls FUN_000b8024 (used only for movies) = one textured quad, then an
+  optional second quad with transparency (the save icon). Player object: pointer at 0x101f9c80; +0x04 name
+  ("mv10.pam", std::string, length limit at +0x18), +0x538 state (7 = playing, 0xb = finished), +0x550 = 1 asks to
+  skip (accepted after 1.5 s), +0x552 skip buttons, +0x658 u64 time in microseconds, +0x684 frame buffer.
+- Our branch: 0xb8390 (cmpdi cr7,r22,0 -> bl 0x2525c0), the only original instruction changed. The routine and
+  the packed pictures sit in the empty padding after program segments 0 and 1 (file size unchanged; 53,464 of
+  55,872 and 22,530 of 55,040 bytes used). Free space for about 35 KB more of subtitles.
+- Frame buffer: 32 MB of video memory reserved per movie, 4 x 0x384000 used (measured); the subtitle picture goes to
+  +0x1f00000. Video heap during movies: 123 MB of 243 MB free.
+- Drawing: FUN_0005553c(ctx, CellGcmTexture*) bind, 0x20c944 filter, 0x20ddb8 vertex constants (0 = position matrix,
+  4 = texture matrix), 0x20cee0(ctx, 6, 0, 4) quad; ctx = *(0x100f9c48). Position is taken from the movie's own
+  matrix, so it follows any output size (the disc supports 480p, 720p, 1080p).
+- Container: tools/ps3/selfpack.py puts the changed program back into the original EBOOT.BIN container (same
+  keys, same size; repacking the unchanged program gives the original file). The header signature is NOT renewed yet:
+  RPCS3 ignores it, a real PS3 may not. RPCS3 refuses a disc whose EBOOT.BIN is a plain ELF ("encrypted").
+- Test tools: tools/movmon.py (shots/keys/skip at exact movie times), subsync.py (compares shots with the movie
+  frame + expected subtitle), vmem.py (video memory), patchsize.py (patch size per file, 2 s), peek.py.
