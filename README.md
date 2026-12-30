@@ -55,7 +55,7 @@ movies are the original ones and the disc layout stays the original's; the game'
 (EBOOT.BIN, which now draws the movie subtitles) change.
 
 The subtitled movies were tested on a real PlayStation 3 with custom firmware and in RPCS3. **HEN is untested**: if
-v1.0.2 does not start on your console, use [v1.0.1](../../releases/tag/v1.0.1), which keeps the original program.
+v1.0.2 does not start on your console, please report it in [Issues](../../issues).
 
 ## Known limitations
 
