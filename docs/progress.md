@@ -225,3 +225,11 @@
 **Next**
 - v1.0.2 published 2026-12-24 (user: "publish now"); disc test_v1.0.2. Next: user reports on battles, save/load, Library.
 - Older test discs deleted (user asked); the original .iso and test_v1.0.2 kept.
+
+## 2026-12-24 (later) - catch-up, state checked (nothing in the game changed)
+- GitHub v1.0.2 now has the small patch (11,463,303 bytes, SHA-256 7687d9d0..., same as in "Small patches").
+  work/release/ still holds the older 14.3 MB v1.0.2 patch (and v1.0.1): out of date, don't upload.
+- tools/release.py still uses the old vcdiff.py matching: make it call tools/smallpatch.py before the next release.
+- Local git is one commit behind GitHub (README edit): pull before the next push. CLAUDE.md and tools/smallpatch.py
+  are not committed yet. No open issues on GitHub.
+- Next: unchanged - user's reports on battles, save/load, Library (not yet seen running in English).
